@@ -337,6 +337,23 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .aff-card .aff-ad img{display:block;max-width:100%;height:auto;border-radius:8px}
 @media (max-width:620px){.aff-card{padding:18px}.aff-card .aff-ad{margin:0 auto}}
 /* --- end added --- */
+
+/* Domain rows: one line per domain, site theme colors */
+.dlist{display:grid;gap:12px}
+.dr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.dr.open{border-color:var(--teal)}
+.dr-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.dn{margin:0;font:600 1.45rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.dn span{color:var(--teal)}
+.dpill{background:var(--s1);border:1px solid var(--line);color:var(--mute);border-radius:99px;padding:2px 11px;font-size:.82rem;font-weight:500}
+.dr .acts{padding-top:12px}
+.dr .acts .btn,.dr .acts .tg{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;font-size:.92rem;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px}
+.dr .acts .btn:hover,.dr .acts .tg:hover{border-color:var(--teal)}
+.dr .acts .btn.buy{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.dr .acts .btn.buy:hover{background:#096661}
+.tg svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}
+.dr.open .tg svg{transform:rotate(180deg)}
+.dr.open .more{display:block;margin-top:14px}
 </style>
 <link rel="stylesheet" href="dd-extras.css">
 <script src="dd-extras.js" defer></script>
@@ -363,7 +380,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 
 <section class="blk" id="domains"><h2>Available domains</h2>
 <p class="sub">Every name was checked before it was listed. Choose a category, tap Details for the full breakdown, or send me an offer.</p>
-<div class="filters" id="filters"></div><div class="grid" id="domainGrid"></div></section>
+<div class="filters" id="filters"></div><div class="dlist" id="domainGrid"></div></section>
 </main>
 </div>
 
@@ -618,10 +635,11 @@ var F=document.getElementById("filters"),G=document.getElementById("domainGrid")
 function clean(t){return t.replace(/^[^A-Za-z0-9]+/,"")}
 function url(d){var l=d.name.toLowerCase();return l.indexOf("scholarship")>-1?"case-study-scholarship.html#"+l.replace("scholarship",""):"case-study-"+l+".html"}
 var all=[];groups.forEach(function(g){g.items.forEach(function(d){d._g=clean(g.title);all.push(d)})});
+function pill(d){return d.badge+(/Letter/.test(d.badge)?"":" \u00b7 "+d.name.length+" Letters")}
 function card(d){
  var full=d.name+d.ext,dm="contact.html?domain="+encodeURIComponent(full);
  var more='<b>Why it’s good</b>'+d.whyGood+'<b>Where it fits</b>'+d.fitsWhere+'<b>Brandability</b>'+d.brandability+'<b>Demand in 10 years</b>'+d.demand10yr+(d.know?'<b>Good to know</b>'+d.know:'');
- return '<article class="card"><span class="cat">'+d.badge+'</span><h3>'+full+'</h3><p>'+d.tag+'</p><ul class="ck">'+d.pills.map(function(p){return "<li>"+p+"</li>"}).join("")+'</ul><div class="acts"><button type="button" class="tg" aria-expanded="false">Details</button><a class="btn or" href="'+url(d)+'">Case study</a><a class="btn" href="'+dm+'">DM for deal</a><a class="btn" style="--c:var(--blue)" href="'+d.marketUrl+'" target="_blank" rel="noopener">Buy now</a></div><div class="more">'+more+'</div></article>';
+ return '<article class="dr"><div class="dr-top"><h3 class="dn">'+d.name+'<span>'+d.ext+'</span></h3><span class="dpill">'+pill(d)+'</span></div><div class="acts"><button type="button" class="tg" aria-expanded="false">Details <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><a class="btn" href="'+url(d)+'">Case Study</a><a class="btn" href="'+dm+'">DM for Me</a><a class="btn buy" href="'+d.marketUrl+'" target="_blank" rel="noopener">Buy Now</a></div><div class="more">'+more+'</div></article>';
 }
 function show(c){
  Array.prototype.forEach.call(F.children,function(b){b.setAttribute("aria-pressed",b.textContent===c)});
@@ -629,7 +647,7 @@ function show(c){
 }
 var cats=["All"];all.forEach(function(d){if(cats.indexOf(d._g)<0)cats.push(d._g)});
 cats.forEach(function(c){var b=document.createElement("button");b.type="button";b.className="f";b.textContent=c;b.onclick=function(){show(c)};F.appendChild(b)});
-G.addEventListener("click",function(e){var b=e.target.closest(".tg");if(!b)return;var c=b.closest(".card");c.classList.toggle("open");b.setAttribute("aria-expanded",c.classList.contains("open"))});
+G.addEventListener("click",function(e){var b=e.target.closest(".tg");if(!b)return;var c=b.closest(".dr");c.classList.toggle("open");b.setAttribute("aria-expanded",c.classList.contains("open"))});
 GL.innerHTML=all.map(function(d){return '<a href="'+url(d)+'">'+d.name+d.ext+'</a>'}).join("");
 show("All");
 })();
