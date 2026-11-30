@@ -350,7 +350,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .dr .acts .btn,.dr .acts .tg{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;font-size:.92rem;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px}
 .dr .acts .btn:hover,.dr .acts .tg:hover{border-color:var(--teal)}
 .dr .acts .btn.buy{background:var(--teal);border-color:var(--teal);color:var(--on)}
-.dr .acts .btn.buy:hover{background:#096661}
+.dr .acts .btn.buy:hover{background:#744F0F}
 .tg svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}
 .dr.open .tg svg{transform:rotate(180deg)}
 .dr.open .more{display:block;margin-top:14px}
@@ -392,6 +392,43 @@ body{overflow-x:clip}
 .hcard .go.hl:hover span{transform:translateX(4px)}
 .hbadge{position:absolute;top:18px;right:18px;background:#e3b53d;color:#1a1405;font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:99px}
 @media (prefers-reduced-motion:reduce){.hcard .go.hl,.hcard .go.hl span{transition:none}}
+
+/* Match lower page to the dark gold hero: warm light theme + gold accents */
+:root{--bg:#FAF9F6;--ink:#1a1812;--mute:#5c5648;--line:#E5E1D8;--teal:#8F6A16;--blue:#8F6A16;--s1:#FBF6EA;--s2:#F5EFE0;--or-bg:#FBF6EA;--or-ink:#8F6A16;--or-line:#E8D5A7}
+/* Dark band: due-diligence section */
+#checks{position:relative;isolation:isolate;color:#f5f1e8;padding:56px 0 52px;margin-top:64px}
+#checks::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:radial-gradient(720px 280px at 85% 0%,rgba(227,181,61,.15),transparent 70%),linear-gradient(180deg,#2d2921,#221f18)}
+#checks h2,#checks h3{color:#f5f1e8}
+#checks .sub,#checks .four p{color:#a9a395}
+#checks .four div{border-left-color:#e3b53d}
+#checks a{color:#e3b53d!important}
+#checks a:focus-visible{outline-color:#e3b53d}
+/* Dark footer */
+footer{background:radial-gradient(800px 240px at 50% 0%,rgba(227,181,61,.11),transparent 70%),linear-gradient(180deg,#2a261e,#1d1a14);color:#b8b2a3;border-top:1px solid rgba(227,181,61,.38)}
+footer a{color:#e8e2d3}footer a:hover{color:#e3b53d}
+footer .fbrand b,footer h4{color:#f5f1e8!important}
+footer .xp a{background:#38332a;border-color:#4d4635}footer .xp a:hover{border-color:#e3b53d}
+footer .footer-social a{background:#38332a;border-color:#4d4635;color:#e8e2d3}
+footer .legal{border-top-color:#4d4635}footer .legal button{color:#e8e2d3}
+footer a:focus-visible,footer button:focus-visible{outline-color:#e3b53d}
+
+/* Fixes for rules in dd-extras.css (loads after this style block) */
+html.wd .hero-dark .lang-switch summary{background:#2a261d;border-color:#3a3326;color:#f5f1e8}
+html.wd .hero-dark .lang-switch summary:hover{background:#3a3326;border-color:#e3b53d}
+html.wd .hero-dark .lang-switch summary:focus-visible{outline-color:#e3b53d}
+.hero-dark .logo .bn small{color:#a9a395}
+html.wd .hero-dark .bar nav>a.nav-tool{background:rgba(227,181,61,.14);color:#f3c95c;border:1px solid rgba(227,181,61,.45)}
+html.wd .hero-dark .bar nav>a.nav-tool:hover{background:#e3b53d;color:#1a1405}
+@media(max-width:640px){
+  .hero-dark .bar nav>a{background:#25221b;border-color:#3a3326;color:#e8e2d3}
+  .hero-dark .bar nav>a[aria-current]{border-color:#e3b53d;color:#e3b53d}
+}
+/* Newsletter box: gold instead of blue */
+html.wd .dd-signup{background:#FBF6EA;border-color:#E8D5A7;box-shadow:0 6px 20px rgba(143,106,22,.12)}
+html.wd .dd-signup p,html.wd .dd-su-consent{color:var(--mute)}
+html.wd .dd-su-btn{background:#8F6A16}
+html.wd .dd-su-row input[type=email]:focus{border-color:#8F6A16;box-shadow:0 0 0 3px rgba(143,106,22,.25)}
+html.wd .dd-su-consent input{accent-color:#8F6A16}
 </style>
 <link rel="stylesheet" href="dd-extras.css">
 <script src="dd-extras.js" defer></script>
