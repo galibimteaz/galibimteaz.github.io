@@ -311,6 +311,23 @@ html.wd[lang="zh-Hans"] h1,html.wd[lang="zh-Hans"] h2,html.wd[lang="zh-Hans"] h3
 [dir=rtl] .pubs a:hover{border-left-color:var(--teal);border-right-color:var(--teal)}
 [dir=rtl] .meet{text-align:right}
 @media (max-width:860px){[dir=rtl] .meet{text-align:right}}
+
+/* Domain rows: one line per domain, site theme colors */
+.dlist{display:grid;gap:12px}
+.dr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.dr.open{border-color:var(--teal)}
+.dr-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.dn{margin:0;font:600 1.45rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}
+.dn span{color:var(--teal)}
+.dpill{background:var(--s1);border:1px solid var(--line);color:var(--mute);border-radius:99px;padding:2px 11px;font-size:.82rem;font-weight:500}
+.dr .acts{padding-top:12px}
+.dr .acts .btn,.dr .acts .tg{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;font-size:.92rem;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px}
+.dr .acts .btn:hover,.dr .acts .tg:hover{border-color:var(--teal)}
+.dr .acts .btn.buy{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.dr .acts .btn.buy:hover{background:#096661}
+.tg svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}
+.dr.open .tg svg{transform:rotate(180deg)}
+.dr.open .more{display:block;margin-top:14px}
 </style>
 <link rel="stylesheet" href="dd-extras.css">
 <script src="dd-extras.js" defer></script>
@@ -335,7 +352,7 @@ html.wd[lang="zh-Hans"] h1,html.wd[lang="zh-Hans"] h2,html.wd[lang="zh-Hans"] h3
 
 <section class="blk" id="domains"><h2>Dominios disponibles</h2>
 <p class="sub">Cada nombre se revisó antes de listarlo. Elige una categoría, pulsa «Detalles» para ver el desglose completo o envíame una oferta.</p>
-<div class="filters" id="filters"></div><div class="grid" id="domainGrid"></div></section>
+<div class="filters" id="filters"></div><div class="dlist" id="domainGrid"></div></section>
 </main>
 </div>
 
@@ -708,10 +725,11 @@ var F=document.getElementById("filters"),G=document.getElementById("domainGrid")
 function clean(t){return t.replace(/^\S+\s+/,"")}
 function url(d){var l=d.name.toLowerCase();return l.indexOf("scholarship")>-1?"case-study-scholarship"+SUF+".html#"+l.replace("scholarship",""):"case-study-"+l+SUF+".html"}
 var all=[];groups.forEach(function(g){g.items.forEach(function(d){d._g=clean(g.title);all.push(d)})});
+function pill(d){return d.badge+(/letras/.test(d.badge)?"":" \u00b7 "+d.name.length+" letras")}
 function card(d){
  var full=d.name+d.ext,dm="https://mail.google.com/mail/?view=cm&fs=1&to="+MAIL+"&su="+encodeURIComponent("Inquiry: "+full)+"&body="+encodeURIComponent("Hi Imteaz,\n\nI'm interested in "+full+". Could we discuss pricing?\n\n");
  var more='<b>'+LBL.why+'</b>'+d.whyGood+'<b>'+LBL.fits+'</b>'+d.fitsWhere+'<b>'+LBL.brand+'</b>'+d.brandability+'<b>'+LBL.dem+'</b>'+d.demand10yr+(d.know?'<b>'+LBL.know+'</b>'+d.know:'');
- return '<article class="card"><span class="cat">'+d.badge+'</span><h3>'+full+'</h3><p>'+d.tag+'</p><ul class="ck">'+d.pills.map(function(p){return "<li>"+p+"</li>"}).join("")+'</ul><div class="acts"><button type="button" class="tg" aria-expanded="false">'+LBL.det+'</button><a class="btn or" href="'+url(d)+'">'+LBL.cs+'</a><a class="btn" href="'+dm+'" target="_blank" rel="noopener">'+LBL.dm+'</a><a class="btn" style="--c:var(--blue)" href="'+d.marketUrl+'" target="_blank" rel="noopener">'+LBL.buy+'</a></div><div class="more">'+more+'</div></article>';
+ return '<article class="dr"><div class="dr-top"><h3 class="dn">'+d.name+'<span>'+d.ext+'</span></h3><span class="dpill">'+pill(d)+'</span></div><div class="acts"><button type="button" class="tg" aria-expanded="false">'+LBL.det+' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><a class="btn" href="'+url(d)+'">'+LBL.cs+'</a><a class="btn" href="'+dm+'" target="_blank" rel="noopener">'+LBL.dm+'</a><a class="btn buy" href="'+d.marketUrl+'" target="_blank" rel="noopener">'+LBL.buy+'</a></div><div class="more">'+more+'</div></article>';
 }
 function show(c){
  Array.prototype.forEach.call(F.children,function(b){b.setAttribute("aria-pressed",b.getAttribute("data-k")===c)});
@@ -719,7 +737,7 @@ function show(c){
 }
 var cats=["All"];all.forEach(function(d){if(cats.indexOf(d._g)<0)cats.push(d._g)});
 cats.forEach(function(c){var b=document.createElement("button");b.type="button";b.className="f";b.setAttribute("data-k",c);b.textContent=c==="All"?LBL.all:c;b.onclick=function(){show(c)};F.appendChild(b)});
-G.addEventListener("click",function(e){var b=e.target.closest(".tg");if(!b)return;var c=b.closest(".card");c.classList.toggle("open");b.setAttribute("aria-expanded",c.classList.contains("open"))});
+G.addEventListener("click",function(e){var b=e.target.closest(".tg");if(!b)return;var c=b.closest(".dr");c.classList.toggle("open");b.setAttribute("aria-expanded",c.classList.contains("open"))});
 GL.innerHTML=all.map(function(d){return '<a href="'+url(d)+'">'+d.name+d.ext+'</a>'}).join("");
 show("All");
 })();
