@@ -1,29 +1,45 @@
-/* dd-theme.css: warm gold theme with dark header strip and dark footer.
+/* dd-theme.css: full dark theme (warm black shades + gold), same look as the home hero.
    Load AFTER dd-extras.css on every page. */
 
-/* 1. Warm light theme: gold replaces teal and blue */
-:root{--bg:#FAF9F6;--ink:#1a1812;--mute:#5c5648;--line:#E5E1D8;--teal:#8F6A16;--blue:#8F6A16;--s1:#FBF6EA;--s2:#F5EFE0;--or-bg:#FBF6EA;--or-ink:#8F6A16;--or-line:#E8D5A7}
-body{overflow-x:clip}
+/* 1. Dark palette: every page color comes from these variables */
+:root{
+  --bg:#16140f;--card:#211e17;--ink:#f5f1e8;--mute:#b3ad9f;--line:#3a3326;
+  --teal:#e3b53d;--blue:#e3b53d;--on:#1a1405;--gold:#e3b53d;
+  --s1:#2a251a;--s2:#2f2a1e;
+  --or-bg:#2a251a;--or-ink:#f3c95c;--or-line:#5c4c1c;
+  --accent:#e3b53d;--panel:#211e17;--warn:#f0a07e;
+  --bg-raised:#211e17;--bg-card:#211e17;--cream:#f5f1e8;--gold-bright:#e3b53d;--line-strong:rgba(227,181,61,.45);
+  color-scheme:dark}
+html{background:#16140f}
+body{background:var(--bg);color:var(--ink);overflow-x:clip}
 
 /* 2. Dark header strip (full width, no markup change) */
-html.wd .bar{position:relative;isolation:isolate}
-html.wd .bar::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:radial-gradient(700px 160px at 50% 0%,rgba(227,181,61,.18),transparent 70%),linear-gradient(180deg,#1f1c15,#1b1812)}
-html.wd .hero-dark .bar::before{display:none}
-html.wd .bar .logo{color:#f5f1e8}
-html.wd .bar .logo .bn small{color:#a9a395}
-html.wd .bar nav>a,html.wd .bar .nav-dd summary{color:#b9b3a4}
-html.wd .bar nav>a:hover,html.wd .bar nav>a[aria-current],html.wd .bar .nav-dd summary:hover,html.wd .bar .nav-dd[open] summary,html.wd .bar .nav-dd.cur summary{color:#e3b53d}
-html.wd .bar nav>a.nav-tool{background:rgba(227,181,61,.14);color:#f3c95c;border:1px solid rgba(227,181,61,.45)}
-html.wd .bar nav>a.nav-tool:hover{background:#e3b53d;color:#1a1405}
-html.wd .bar .lang-switch summary{background:#2a261d;border-color:#3a3326;color:#f5f1e8}
-html.wd .bar .lang-switch summary:hover{background:#3a3326;border-color:#e3b53d}
-html.wd .bar a:focus-visible,html.wd .bar button:focus-visible,html.wd .bar summary:focus-visible{outline:3px solid #e3b53d;outline-offset:3px}
+html .bar{position:relative;isolation:isolate}
+html .bar::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:radial-gradient(700px 160px at 50% 0%,rgba(227,181,61,.18),transparent 70%),linear-gradient(180deg,#1f1c15,#1b1812)}
+html .hero-dark .bar::before{display:none}
+html .bar .logo{color:#f5f1e8}
+html .bar .logo .bn small{color:#a9a395}
+html .bar nav>a,html .bar .nav-dd summary{color:#b9b3a4}
+html .bar nav>a:hover,html .bar nav>a[aria-current],html .bar .nav-dd summary:hover,html .bar .nav-dd[open] summary,html .bar .nav-dd.cur summary{color:#e3b53d}
+html .bar nav>a.nav-tool{background:rgba(227,181,61,.14);color:#f3c95c;border:1px solid rgba(227,181,61,.45)}
+html .bar nav>a.nav-tool:hover{background:#e3b53d;color:#1a1405}
+html .bar .lang-switch summary{background:#2a261d;border-color:#3a3326;color:#f5f1e8}
+html .bar .lang-switch summary:hover{background:#3a3326;border-color:#e3b53d}
+html .bar a:focus-visible,html .bar button:focus-visible,html .bar summary:focus-visible{outline:3px solid #e3b53d;outline-offset:3px}
 @media(max-width:640px){
-  html.wd .bar nav>a{background:#25221b;border-color:#3a3326;color:#e8e2d3}
-  html.wd .bar nav>a[aria-current]{border-color:#e3b53d;color:#e3b53d}
+  html .bar nav>a{background:#25221b;border-color:#3a3326;color:#e8e2d3}
+  html .bar nav>a[aria-current]{border-color:#e3b53d;color:#e3b53d}
 }
 
-/* 3. Dark band: add class="dark-band" to any section (full width, any alignment) */
+/* 3. Page header: serif title like the home hero */
+html main h1,html main header.hero h1{font-family:"Playfair Display",Georgia,serif;letter-spacing:0}
+html main .eyebrow{color:#e3b53d}
+html main>.wrap:first-child:has(.page-head,.about-hero){position:relative;isolation:isolate;padding-bottom:48px}
+html main>.wrap:first-child:has(.page-head,.about-hero)::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:radial-gradient(760px 300px at 50% 0%,rgba(227,181,61,.17),transparent 70%),linear-gradient(180deg,#1b1812,#15130e)}
+html main .btn.outline{background:#2a261d;border:1px solid #3a3326;color:#f5f1e8}
+html main .btn.outline:hover{border-color:#e3b53d}
+
+/* 4. Dark band (lighter shade): add class="dark-band" to any section */
 .dark-band{background:#292520;box-shadow:0 0 0 100vmax #292520;clip-path:inset(0 -100vmax);color:#b8b2a3;padding:56px 0 52px;margin-top:64px}
 .dark-band h2,.dark-band h3,.dark-band b,.dark-band .step-title,.dark-band .dsteps li b{color:#f5f1e8}
 .dark-band p,.dark-band li,.dark-band .step-desc{color:#b8b2a3}
@@ -34,7 +50,7 @@ html.wd .bar a:focus-visible,html.wd .bar button:focus-visible,html.wd .bar summ
 .dark-band>h2{border-inline-start-color:#e3b53d}
 .dark-band a:focus-visible{outline-color:#e3b53d}
 
-/* 4. Dark footer with readable social logos */
+/* 5. Footer: lighter black, gold hairline, readable social logos */
 footer{background:radial-gradient(800px 240px at 50% 0%,rgba(227,181,61,.11),transparent 70%),linear-gradient(180deg,#2a261e,#1d1a14);color:#b8b2a3;border-top:1px solid rgba(227,181,61,.38)}
 footer a{color:#e8e2d3}footer a:hover{color:#e3b53d}
 footer .fbrand b,footer h4{color:#f5f1e8!important}
@@ -44,22 +60,57 @@ footer .footer-social a:hover{background:#fff;color:#1a1812;box-shadow:0 0 0 2px
 footer .legal{border-top-color:#4d4635}footer .legal button{color:#e8e2d3}
 footer a:focus-visible,footer button:focus-visible{outline-color:#e3b53d}
 
-/* 5. Newsletter box: gold instead of blue */
-html.wd .dd-signup{background:#FBF6EA;border-color:#E8D5A7;box-shadow:0 6px 20px rgba(143,106,22,.12)}
-html.wd .dd-signup p,html.wd .dd-su-consent{color:var(--mute)}
-html.wd .dd-su-btn{background:#8F6A16}
-html.wd .dd-su-row input[type=email]:focus{border-color:#8F6A16;box-shadow:0 0 0 3px rgba(143,106,22,.25)}
-html.wd .dd-su-consent input{accent-color:#8F6A16}
+/* 6. Blocks that had fixed light/navy colors */
+.cta,.fbx,.human,.cover{background:#0f0d09;border:1px solid #3a3326}
+.cta p,.fbx span,.human p{color:#b8b2a3}
+.cta .btn.ol,.human .ol{border-color:#6b6455}
+.stp .n,.sbtn,.pt th{color:#1a1405}
+.tool-box{background:#2a251a;border-color:#5c4c1c}
+.tool-box p{color:#e8e2d3}
+.tool-box .tool-tag{background:#3a3326;color:#f3c95c}
+.rs.approved{background:#14341f;color:#7ee0a3}
+.rs.rejected,.fs.error{background:#3a1b1b;color:#f2a7a7}
+.res b.warn{background:#3a2a12;color:#f3c95c}
 
-/* 6. Dark page header, matches the home hero */
-html.wd main>.wrap:first-child:has(.page-head,.about-hero){position:relative;isolation:isolate;padding-bottom:48px;color:#f5f1e8}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero)::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:radial-gradient(760px 300px at 50% 0%,rgba(227,181,61,.17),transparent 70%),linear-gradient(180deg,#1b1812,#15130e)}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(2rem,4.4vw,3rem);line-height:1.15;letter-spacing:0;color:#f5f1e8}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) .eyebrow{color:#e3b53d}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) p,html.wd main>.wrap:first-child:has(.page-head,.about-hero) .lead,html.wd main>.wrap:first-child:has(.page-head,.about-hero) .updated,html.wd main>.wrap:first-child:has(.page-head,.about-hero) figcaption{color:#b8b2a3}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) a:not(.btn){color:#e3b53d}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) .btn.primary{background:#e3b53d;color:#1a1405}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) .btn.primary:hover{background:#efc650}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) .btn.outline{background:#2a261d;border:1px solid #3a3326;color:#f5f1e8}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) .btn.outline:hover{border-color:#e3b53d}
-html.wd main>.wrap:first-child:has(.page-head,.about-hero) a:focus-visible{outline:3px solid #e3b53d;outline-offset:3px}
+/* 7. Newsletter, order form, quotes (from dd-extras.css) */
+html .dd-signup,html .dd-order,html .dd-quote,html .dd-next{background:var(--card);border-color:var(--line);box-shadow:none}
+html .dd-quote{border-left-color:#e3b53d}
+html .dd-signup p,html .dd-su-consent,html .dd-o-lead,html .dd-o-opt,html .dd-o-note,html .dd-next p,html .dd-quote figcaption span{color:var(--mute)}
+html .dd-su-consent a,html .dd-o-note a{color:var(--ink)}
+html .dd-su-row input[type=email],html .dd-o-field input,html .dd-o-field select,html .dd-o-field textarea{background:#1b1812;color:var(--ink);border-color:var(--line)}
+html .dd-su-row input[type=email]:focus,html .dd-o-field input:focus,html .dd-o-field select:focus,html .dd-o-field textarea:focus{border-color:#e3b53d;box-shadow:0 0 0 3px rgba(227,181,61,.25)}
+html .dd-su-btn,html .dd-next-btns .pri{background:#e3b53d;color:#1a1405}
+html .dd-next-btns .sec{background:transparent;color:#e3b53d;border-color:#e3b53d}
+html .dd-su-consent input{accent-color:#e3b53d}
+html .dd-su-status.ok{background:#14341f;color:#7ee0a3}
+html .dd-signup button:focus-visible,html .dd-signup a:focus-visible{outline-color:#e3b53d}
+
+/* 8. Language pages keep their flag accent, brightened for the dark background */
+html[data-flag="sa"]{--teal:#5fe39a;--blue:#3fcf86;--s1:#12261c;--s2:#14301f}
+html[data-flag="cn"]{--teal:#ff6b57;--blue:#ffd83a;--s1:#2d1713;--s2:#33270f}
+html[data-flag="es"]{--teal:#ff6b5e;--blue:#ffd34d;--s1:#2d1714;--s2:#33290f}
+html .dd-consent .dd-ok{background:var(--gold-bright);color:#1a1405}
+
+/* 7b. Same rules for pages whose own CSS uses html.wd (higher specificity) */
+html.wd .dd-signup,html.wd .dd-order,html.wd .dd-quote,html.wd .dd-next{background:var(--card);border-color:var(--line);box-shadow:none}
+html.wd .dd-quote{border-left-color:#e3b53d}
+html.wd .dd-signup p,html.wd .dd-su-consent,html.wd .dd-o-lead,html.wd .dd-o-opt,html.wd .dd-o-note,html.wd .dd-next p,html.wd .dd-quote figcaption span{color:var(--mute)}
+html.wd .dd-su-consent a,html.wd .dd-o-note a{color:var(--ink)}
+html.wd .dd-su-row input[type=email],html.wd .dd-o-field input,html.wd .dd-o-field select,html.wd .dd-o-field textarea{background:#1b1812;color:var(--ink);border-color:var(--line)}
+html.wd .dd-su-row input[type=email]:focus,html.wd .dd-o-field input:focus,html.wd .dd-o-field select:focus,html.wd .dd-o-field textarea:focus{border-color:#e3b53d;box-shadow:0 0 0 3px rgba(227,181,61,.25)}
+html.wd .dd-su-btn,html.wd .dd-next-btns .pri{background:#e3b53d;color:#1a1405}
+html.wd .dd-next-btns .sec{background:transparent;color:#e3b53d;border-color:#e3b53d}
+html.wd .dd-su-consent input{accent-color:#e3b53d}
+html.wd .dd-su-status.ok{background:#14341f;color:#7ee0a3}
+html.wd .dd-signup button:focus-visible,html.wd .dd-signup a:focus-visible{outline-color:#e3b53d}
+
+/* 9. Tables and small fixes */
+.tbl table{background:var(--card);color:var(--ink)}
+.tbl thead th{background:var(--s1);color:#f5f1e8}
+.tbl th,.tbl td{border-color:var(--line)}
+.tbl tbody th{background:var(--bg);color:var(--ink)}
+.tbl tbody tr:nth-child(even) td{background:var(--s1)}
+.pt tr:nth-child(even) td{background:var(--s1)}
+.pt.tl tr:nth-child(even) td{background:var(--s2)}
+html:not([data-flag]):not(.wd) button{color:#1a1405}
+html:not([data-flag]):not(.wd) a.nav-tool{background:rgba(227,181,61,.14);color:#f3c95c;border-color:rgba(227,181,61,.45)}
