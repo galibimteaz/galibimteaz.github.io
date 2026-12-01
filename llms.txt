@@ -11,7 +11,7 @@ Site languages: English, Arabic (العربية), Mandarin Chinese (中文), Spa
 - [FAQ](https://galibsjournal.com/faq.html): answers on LinkedIn ghostwriting, domain buying, trademark clearance, UDRP history, valuation, brokerage, pricing and payment
 - [DIOS due-diligence workflow](https://galibsjournal.com/workflow.html): the five-stage process behind every listing
 - [Why it matters to founders](https://galibsjournal.com/why-it-matters.html): why the names rejected during due diligence matter more than the one chosen, covering trademark conflicts, hidden domain history, data-backed pricing and global scalability
-- [Blog](https://galibsjournal.com/blog.html): articles on domain pricing, trademark screening, naming and new gTLDs
+- [Blog](https://galibsjournal.com/blog.html): articles on domain pricing, trademark screening, naming, new gTLDs and LinkedIn ghostwriting
 - [Contact](https://galibsjournal.com/contact.html)
 
 ## Published writing
@@ -24,6 +24,8 @@ Site languages: English, Arabic (العربية), Mandarin Chinese (中文), Spa
 - [The Grief Market Nobody Likes to Talk About](https://galibsjournal.com/blog-post-grief-market.html): market numbers for grief-tech and three matching .com domains
 - [The TLD Fight Is On: 1,615 Applications, and One Question Nobody Is Asking](https://galibsjournal.com/blog-post-tld-fight-circleid.html): ICANN's 2026 new-gTLD round (originally on CircleID)
 - [TLDFight: Who Wins When 1,615 Applications Collide?](https://galibsjournal.com/blog-post-tldfight-linkedin.html): a shorter plain-English version of the same topic
+- [LinkedIn Ghostwriter: 5 Questions I Ask Before Writing](https://galibsjournal.com/blog-post-linkedin-ghostwriter-questions.html): the five questions a LinkedIn ghostwriter asks founders and domain investors before writing a post (also a LinkedIn newsletter)
+- [How Much Does a LinkedIn Ghostwriter Cost in 2026?](https://galibsjournal.com/blog-post-linkedin-ghostwriter-cost.html): published provider offers, what each price includes, and the plans and terms on this site
 
 ## Policies
 - [Privacy Policy](https://galibsjournal.com/privacy-policy.html): analytics cookies load only after the visitor accepts; visitor data is not sold, shared or used for other purposes
