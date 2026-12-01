@@ -142,3 +142,7 @@ html main>.intro a{color:#e3b53d}
 #checks a{color:#e3b53d!important}
 /* quote under a hero title */
 html main>header.hero .pq,html main>article>header.hero .pq{background:rgba(255,255,255,.06);color:#f5f1e8;border-color:#e3b53d}
+
+/* header stays above the hero strip so the Blog dropdown is visible and clickable */
+html .bar{z-index:60}
+html main>.wrap:first-child:has(.page-head,.about-hero),html main>header.hero,html main>article>header.hero{z-index:1}
