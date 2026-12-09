@@ -12,7 +12,7 @@ Site languages: English, Arabic (العربية), Mandarin Chinese (中文), Spa
 - [DIOS due-diligence workflow](https://galibsjournal.com/workflow.html): the five-stage process behind every listing
 - [Why it matters to founders](https://galibsjournal.com/why-it-matters.html): why the names rejected during due diligence matter more than the one chosen, covering trademark conflicts, hidden domain history, data-backed pricing and global scalability
 - [Blog](https://galibsjournal.com/blog.html): articles on domain pricing, trademark screening, naming, new gTLDs and LinkedIn ghostwriting
-- [Free LinkedIn Authority Audit](https://galibsjournal.com/linkedin-audit.html): free tool that scores a LinkedIn profile from 0 to 100 across eight areas, lists the three biggest fixes and checks the headline and About text; includes a free written review (one per person) and price comparison for paid profile reviews
+- [Free LinkedIn Authority Audit](https://galibsjournal.com/linkedin-audit.html): free tool that scores a LinkedIn profile from 0 to 100 across eight areas, lists the three biggest fixes and checks the headline and About text; includes a free short written note (one per person) and a $25 full written audit
 - [Free Domain Appraisal Tool](https://galibsjournal.com/domain-appraisal.html): free tool that scores any domain name from 0 to 100 with strengths, risks and a plan to sell it
 - [Contact](https://galibsjournal.com/contact.html)
 
