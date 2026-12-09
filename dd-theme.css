@@ -146,3 +146,8 @@ html main>header.hero .pq,html main>article>header.hero .pq{background:rgba(255,
 /* header stays above the hero strip so the Blog dropdown is visible and clickable */
 html .bar{z-index:60}
 html main>.wrap:first-child:has(.page-head,.about-hero),html main>header.hero,html main>article>header.hero{z-index:1}
+
+/* 7. Free Tools dropdown in the main menu (gold pill like the old tool link) */
+html .bar .nav-dd.nav-tools summary{background:rgba(227,181,61,.14);color:#f3c95c;border:1px solid rgba(227,181,61,.45);border-radius:99px;padding:3px 12px;font-weight:500}
+html .bar .nav-dd.nav-tools summary:hover,html .bar .nav-dd.nav-tools[open] summary,html .bar .nav-dd.nav-tools.cur summary{background:#e3b53d;color:#1a1405}
+@media(max-width:640px){html .bar .nav-dd.nav-tools summary{padding:8px 14px;background:#25221b;border-color:#3a3326;color:#e8e2d3}html .bar .nav-dd.nav-tools.cur summary{border-color:#e3b53d;color:#e3b53d;background:#25221b}}
