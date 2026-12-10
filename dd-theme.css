@@ -151,3 +151,14 @@ html main>.wrap:first-child:has(.page-head,.about-hero),html main>header.hero,ht
 html .bar .nav-dd.nav-tools summary{background:rgba(227,181,61,.14);color:#f3c95c;border:1px solid rgba(227,181,61,.45);border-radius:99px;padding:3px 12px;font-weight:500}
 html .bar .nav-dd.nav-tools summary:hover,html .bar .nav-dd.nav-tools[open] summary,html .bar .nav-dd.nav-tools.cur summary{background:#e3b53d;color:#1a1405}
 @media(max-width:640px){html .bar .nav-dd.nav-tools summary{padding:8px 14px;background:#25221b;border-color:#3a3326;color:#e8e2d3}html .bar .nav-dd.nav-tools.cur summary{border-color:#e3b53d;color:#e3b53d;background:#25221b}}
+
+/* 8. Free Tools menu: grouped items with light colored icons */
+html .bar .nav-dd.nav-tools .nav-dd-menu{min-width:318px;padding:8px}
+.nav-tools .nav-grp{margin:6px 10px 2px;font-size:.74rem;font-weight:600;color:#7a7568;letter-spacing:.04em}
+html .bar nav .nav-dd.nav-tools .nav-dd-menu a{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;border:0;background:transparent;min-height:0;font-size:.95rem}
+html .bar nav .nav-dd.nav-tools .nav-dd-menu a:hover{background:#F4F0E4}
+html .bar nav .nav-dd.nav-tools .nav-dd-menu a[aria-current]{background:#FBF3DC}
+.nav-tools .ti{flex:0 0 34px;width:34px;height:34px;border-radius:9px;display:grid;place-items:center}
+.nav-tools .ti svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav-tools .ti.g{background:#FBF0CC;color:#8F6A16}.nav-tools .ti.m{background:#DDF1E7;color:#1F7A52}.nav-tools .ti.s{background:#DCEBF8;color:#2563A6}
+@media(max-width:640px){html .bar .nav-dd.nav-tools .nav-dd-menu{min-width:0;width:100%}}
