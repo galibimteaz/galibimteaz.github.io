@@ -1,19 +1,12 @@
 /*! Domain Decoded - shared extras: cookie consent (Google Analytics only after Accept),
-   and language-switcher behaviour. */
+   and click tracking. */
 (function () {
   'use strict';
   var GA_ID = 'G-LBK3BEMS0E';
   var KEY = 'dd-consent';
   var root = document.documentElement;
-  var lang = (root.getAttribute('lang') || 'en').toLowerCase();
-  var L = lang.indexOf('ar') === 0 ? 'ar' : lang.indexOf('zh') === 0 ? 'zh' : lang.indexOf('es') === 0 ? 'es' : 'en';
 
-  var TXT = {
-    en: { msg: 'This site uses Google Analytics cookies to understand how visitors use it. Nothing is sold, shared or used for any other purpose, and analytics only start if you accept.', ok: 'Accept', no: 'Decline', more: 'Privacy Policy' },
-    ar: { msg: 'يستخدم هذا الموقع ملفات تعريف الارتباط الخاصة بـ Google Analytics لفهم كيفية استخدام الزوار له. لا يُباع أي شيء ولا يُشارَك ولا يُستخدم لأي غرض آخر، ولا يبدأ التحليل إلا إذا وافقت.', ok: 'أوافق', no: 'أرفض', more: 'سياسة الخصوصية' },
-    zh: { msg: '本网站使用 Google Analytics Cookie 来了解访客如何使用网站。任何信息都不会被出售、共享或用于其他目的，只有在您接受后才会启动统计分析。', ok: '接受', no: '拒绝', more: '隐私政策' },
-    es: { msg: 'Este sitio usa cookies de Google Analytics para entender cómo lo usan los visitantes. No se vende, comparte ni usa nada con otros fines, y el análisis solo se activa si lo aceptas.', ok: 'Aceptar', no: 'Rechazar', more: 'Política de privacidad' }
-  }[L];
+  var TXT = { msg: 'This site uses Google Analytics cookies to understand how visitors use it. Nothing is sold, shared or used for any other purpose, and analytics only start if you accept.', ok: 'Accept', no: 'Decline', more: 'Privacy Policy' };
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function put(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -63,16 +56,6 @@
   }
   window.ddCookieSettings = showBar;
 
-  /* ---------- language switcher: close on outside click / Esc ---------- */
-  function wireSwitcher() {
-    var sw = document.querySelector('.lang-switch');
-    if (!sw) return;
-    document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; var s = sw.querySelector('summary'); if (s) s.focus(); } });
-  }
-
-
-
   /* ---------- analytics events (sent only when the visitor accepted cookies, because gtag exists only then) ---------- */
   function track(name, params) { try { if (window.gtag) window.gtag('event', name, params || {}); } catch (e) {} }
   function wireTracking() {
@@ -119,7 +102,6 @@
     if (c === 'granted') loadGA();
     var links = document.querySelectorAll('[data-cookie-settings]');
     for (var i = 0; i < links.length; i++) links[i].addEventListener('click', function (e) { e.preventDefault(); showBar(); });
-    wireSwitcher();
     wireSignup();
     wireTracking();
     // the cookie notice waits until the opening globe has finished

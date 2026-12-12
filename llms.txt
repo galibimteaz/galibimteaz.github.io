@@ -2,7 +2,7 @@
 
 > Domain Decoded is the site of Imteaz (Galib) Chowdhury, a domain investor, naming strategist, brand builder and LinkedIn ghostwriter based in Dhaka, Bangladesh. It lists trademark-cleared, comparable-sales-verified premium .COM domains and offers two services: domain naming and brokerage, and LinkedIn ghostwriting. Every domain is screened with DIOS (Domain Investing Operating System), a five-stage due-diligence process, before it is listed.
 
-Site languages: English, Arabic (العربية), Mandarin Chinese (中文), Spanish (Español). Each page has a translated version with the suffix -ar, -zh or -es (for example services-ar.html).
+The site is in English only.
 
 ## Main pages
 - [Home and portfolio](https://galibsjournal.com/): premium .COM domains for sale with trademark, history and comparable-sales checks
@@ -11,6 +11,8 @@ Site languages: English, Arabic (العربية), Mandarin Chinese (中文), Spa
 - [FAQ](https://galibsjournal.com/faq.html): answers on LinkedIn ghostwriting, domain buying, trademark clearance, UDRP history, valuation, brokerage, pricing and payment
 - [DIOS due-diligence workflow](https://galibsjournal.com/workflow.html): the five-stage process behind every listing
 - [Why it matters to founders](https://galibsjournal.com/why-it-matters.html): why the names rejected during due diligence matter more than the one chosen, covering trademark conflicts, hidden domain history, data-backed pricing and global scalability
+- [LinkedIn ghostwriting](https://galibsjournal.com/linkedin-ghostwriting.html): LinkedIn posts written in the client's own voice, plans, prices and a free first sample post
+- [Domain naming and brokerage](https://galibsjournal.com/domain-naming-brokerage.html): premium .COM naming, trademark-checked reports from $39, brokerage and projects up to $5,000
 - [Blog](https://galibsjournal.com/blog.html): articles on domain pricing, trademark screening, naming, new gTLDs and LinkedIn ghostwriting
 - [Free LinkedIn Authority Audit](https://galibsjournal.com/linkedin-audit.html): free tool that scores a LinkedIn profile from 0 to 100 across eight areas, lists the three biggest fixes and checks the headline and About text; includes a free short written note (one per person) and a $25 full written audit
 - [Free Domain Appraisal Tool](https://galibsjournal.com/domain-appraisal.html): free tool that scores any domain name from 0 to 100 with strengths, risks and a plan to sell it
@@ -31,8 +33,21 @@ Site languages: English, Arabic (العربية), Mandarin Chinese (中文), Spa
 - [TLDFight: Who Wins When 1,615 Applications Collide?](https://galibsjournal.com/blog-post-tldfight-linkedin.html): a shorter plain-English version of the same topic
 - [LinkedIn Ghostwriter: 5 Questions I Ask Before Writing](https://galibsjournal.com/blog-post-linkedin-ghostwriter-questions.html): the five questions a LinkedIn ghostwriter asks founders and domain investors before writing a post (also a LinkedIn newsletter)
 - [How Much Does a LinkedIn Ghostwriter Cost in 2026?](https://galibsjournal.com/blog-post-linkedin-ghostwriter-cost.html): published provider offers, what each price includes, and the plans and terms on this site
+- [What It Really Costs to Hold a Domain Portfolio for One Year](https://galibsjournal.com/blog-post-domain-investing-costs-per-year.html): renewals, privacy, tools and sale fees, with a 50-name budget example using 2026 .com prices
+- [7 Domain Investing Mistakes I Made (and What They Cost Me)](https://galibsjournal.com/blog-post-domain-investing-mistakes.html): beginner mistakes from renewal costs to trademarks, and the rules used now
+- [Domain Renewal Prices Compared: What Registrars Really Charge in Year Two](https://galibsjournal.com/blog-post-domain-renewal-price-comparison.html): Cloudflare, Porkbun, Namecheap and GoDaddy .com renewal prices and hidden fees (Nov 2026)
+- [How to Check If a Domain Is Trademarked Before You Buy](https://galibsjournal.com/blog-post-domain-trademark-check.html): a free 15-minute domain trademark check, how to read results, and when to call a lawyer
+- [How Much Does a Trademark Search Really Cost?](https://galibsjournal.com/blog-post-trademark-search-cost.html): trademark search cost tiers from $0 to $1,000+ and which one a domain buyer needs
+- [How to Buy a Taken Domain Without a Broker (On a Small Budget)](https://galibsjournal.com/blog-post-buy-taken-domain-without-broker.html): finding the owner, making a fair offer and using escrow
+- [How to Check If a Business Name Is Available (Beyond the Domain)](https://galibsjournal.com/blog-post-check-business-name-availability.html): state registry, trademark, DBA, social handles and domain checks, in order
+- [Best AI Domain Name Generators, Tested With Real Availability Checks](https://galibsjournal.com/blog-post-best-ai-domain-name-generator.html): Namelix, GoDaddy and Instant Domain Search compared on price and status
+- [AI Business Name Generator vs Human: I Tested Namelix and ChatGPT](https://galibsjournal.com/blog-post-ai-business-name-generator-vs-human.html): one fictional startup named three ways, with results
+- [7 Best Books on Naming a Business, Ranked by a Domain Investor](https://galibsjournal.com/blog-post-best-books-on-naming-a-business.html): seven naming books ranked for real-world use
+- [Best Trademark Books for Founders Who Can't Afford a Lawyer Yet](https://galibsjournal.com/blog-post-best-trademark-books-for-founders.html): five books and two free resources for choosing, searching and filing a brand name
+- [My Writer Desk Setup: The Gear I Use to Write All Day](https://galibsjournal.com/blog-post-writer-desk-setup.html): keyboard, chair, footrest, monitor and desk used for 8 to 11 hours of writing a day
 
 ## Policies
+- [Affiliate Disclosure](https://galibsjournal.com/affiliate-disclosure.html): how affiliate links are used and marked, and that they do not change what is written
 - [Privacy Policy](https://galibsjournal.com/privacy-policy.html): analytics cookies load only after the visitor accepts; visitor data is not sold, shared or used for other purposes
 - [Disclaimer](https://galibsjournal.com/disclaimer.html): what trademark screening, valuations, brokerage and ghostwriting do and do not guarantee
 

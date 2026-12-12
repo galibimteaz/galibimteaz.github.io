@@ -23,8 +23,8 @@ html .bar nav>a,html .bar .nav-dd summary{color:#b9b3a4}
 html .bar nav>a:hover,html .bar nav>a[aria-current],html .bar .nav-dd summary:hover,html .bar .nav-dd[open] summary,html .bar .nav-dd.cur summary{color:#e3b53d}
 html .bar nav>a.nav-tool{background:rgba(227,181,61,.14);color:#f3c95c;border:1px solid rgba(227,181,61,.45)}
 html .bar nav>a.nav-tool:hover{background:#e3b53d;color:#1a1405}
-html .bar .lang-switch summary{background:#2a261d;border-color:#3a3326;color:#f5f1e8}
-html .bar .lang-switch summary:hover{background:#3a3326;border-color:#e3b53d}
+
+
 html .bar a:focus-visible,html .bar button:focus-visible,html .bar summary:focus-visible{outline:3px solid #e3b53d;outline-offset:3px}
 @media(max-width:640px){
   html .bar nav>a{background:#25221b;border-color:#3a3326;color:#e8e2d3}
@@ -105,16 +105,16 @@ html.wd .dd-su-btn,html.wd .dd-next-btns .pri,html.wd .dd-consent .dd-ok{backgro
 html.wd .dd-next-btns .sec{color:#8F6A16;border-color:#8F6A16}
 html.wd .dd-consent{background:#fff;color:#1a1812}
 html.wd .dd-consent a{color:#8F6A16}
-html.wd .lang-switch summary{background:#2a261d;border-color:#3a3326;color:#f5f1e8}
-html.wd .lang-menu{background:#fff}
-html.wd .lang-menu a{color:#1a1812}
+
+
+
 html.wd .logo .bn small{color:#a9a395}
 .logo .bn small{color:#a9a395}
 
 /* 8. Language pages keep their flag accent (darkened for the light background) */
-html[data-flag="sa"]{--teal:#0a7a45;--blue:#0a7a45;--gold:#0a7a45;--s1:#E6F4EC;--s2:#DDEFE5}
-html[data-flag="cn"]{--teal:#C2301D;--blue:#C2301D;--gold:#C2301D;--s1:#FDEBE7;--s2:#FBE0DA}
-html[data-flag="es"]{--teal:#A8281F;--blue:#A8281F;--gold:#A8281F;--s1:#FDF1D8;--s2:#FAE8C0}
+
+
+
 
 /* 9. Tables and small fixes */
 .tbl table{background:var(--card);color:var(--ink)}
