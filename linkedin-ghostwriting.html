@@ -374,6 +374,7 @@ a.gw2-tag{text-decoration:none}a.gw2-tag:hover,a.gw2-tag:focus-visible{border-co
 .gw2-tbl th{background:var(--s1)}.gw2-tbl td:first-child{font-weight:600}
 @media(max-width:760px){.gw2-week,.gw2-fit,.gw2-3{grid-template-columns:1fr}}
 </style>
+<style>#terms-list li{list-style:none;position:relative;padding-left:30px}#terms-list li::before{content:"✓";position:absolute;left:4px;color:var(--teal);font-weight:700}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -522,7 +523,7 @@ a.gw2-tag{text-decoration:none}a.gw2-tag:hover,a.gw2-tag:focus-visible{border-co
   </div>
 
   <h3 class="gw-group">Simple terms</h3>
-  <ul class="gw-terms">
+  <ul class="gw-terms" id="terms-list">
     <li>Plans are monthly, with no long contract. Payment is made at the start of each month.</li>
     <li>Each post includes one round of edits. Extra rounds are charged separately.</li>
     <li>If a post isn't approved within 48 hours, it moves to the next slot.</li>
