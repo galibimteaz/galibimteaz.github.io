@@ -1,13 +1,13 @@
 # Domain Decoded
 
-> Domain Decoded is the site of Imteaz (Galib) Chowdhury, a domain investor, naming strategist, brand builder and LinkedIn ghostwriter based in Dhaka, Bangladesh. It lists trademark-cleared, comparable-sales-verified premium .COM domains and offers two services: domain naming and brokerage, and LinkedIn ghostwriting. Every domain is screened with DIOS (Domain Investing Operating System), a five-stage due-diligence process, before it is listed.
+> Domain Decoded is the site of Galib Imteaz (also written Imteaz Chowdhury and Imteaz (Galib) Chowdhury), a domain investor, naming strategist, brand builder and LinkedIn ghostwriter based in Dhaka, Bangladesh. It lists trademark-cleared, comparable-sales-verified premium .COM domains and offers two services: domain naming and brokerage, and LinkedIn ghostwriting. Every domain is screened with DIOS (Domain Investing Operating System), a five-stage due-diligence process, before it is listed.
 
 The site is in English only.
 
 ## Main pages
 - [Home and portfolio](https://galibsjournal.com/): premium .COM domains for sale with trademark, history and comparable-sales checks
 - [Services and pricing](https://galibsjournal.com/services.html): LinkedIn ghostwriting plans and domain naming, brokerage and audit pricing, with payment details
-- [About Imteaz (Galib) Chowdhury](https://galibsjournal.com/about.html): who runs the site, how domains are sourced, vetted, named and brokered, the LinkedIn ghostwriting service, his writing for CircleID and the APNIC Blog, and how to get in touch
+- [About Galib Imteaz](https://galibsjournal.com/about.html): who runs the site, how domains are sourced, vetted, named and brokered, the LinkedIn ghostwriting service, his writing for CircleID and the APNIC Blog, and how to get in touch
 - [FAQ](https://galibsjournal.com/faq.html): answers on LinkedIn ghostwriting, domain buying, trademark clearance, UDRP history, valuation, brokerage, pricing and payment
 - [DIOS due-diligence workflow](https://galibsjournal.com/workflow.html): the five-stage process behind every listing
 - [Why it matters to founders](https://galibsjournal.com/why-it-matters.html): why the names rejected during due diligence matter more than the one chosen, covering trademark conflicts, hidden domain history, data-backed pricing and global scalability

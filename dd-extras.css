@@ -363,3 +363,17 @@ html.wd h1,html.wd h2{text-wrap:balance}
 .dd-next-btns .sec{background:#fff;color:#0A66C2;border:1.5px solid #0A66C2}
 .dd-next-btns a:hover{filter:brightness(1.07)}
 @media (max-width:640px){.dd-next{padding:18px}.dd-next-btns{width:100%}.dd-next-btns a{flex:1 1 100%;text-align:center}}
+
+/* ---------- case-study pages: facts table, lists, steps, FAQ, byline ---------- */
+.cs-tbl{overflow-x:auto;margin:6px 0 14px;max-width:46em}
+.cs-tbl table{border-collapse:collapse;width:100%;font-size:.96rem;background:var(--card,#fff)}
+.cs-tbl th,.cs-tbl td{border:1px solid var(--line,#D8E0EA);padding:10px 14px;text-align:left;vertical-align:top}
+.cs-tbl th{width:34%;font-weight:600;background:var(--bg,#F3F6FA)}
+.cs-list,.cs-steps{margin:0 0 14px;padding-left:1.3em;max-width:46em}
+.cs-list li,.cs-steps li{margin:0 0 8px}
+.cs-faq{max-width:46em}
+.cs-faq details{background:var(--card,#fff);border:1px solid var(--line,#D8E0EA);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+.cs-faq summary{cursor:pointer;font-weight:600}
+.cs-faq details[open] summary{margin-bottom:8px}
+.cs-faq details p{margin:0;color:var(--mute,#51627A)}
+.cs-by{color:var(--mute,#51627A);font-size:.92rem;margin:14px 0 0}

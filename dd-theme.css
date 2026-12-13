@@ -162,3 +162,7 @@ html .bar nav .nav-dd.nav-tools .nav-dd-menu a[aria-current]{background:#FBF3DC}
 .nav-tools .ti svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .nav-tools .ti.g{background:#FBF0CC;color:#8F6A16}.nav-tools .ti.m{background:#DDF1E7;color:#1F7A52}.nav-tools .ti.s{background:#DCEBF8;color:#2563A6}
 @media(max-width:640px){html .bar .nav-dd.nav-tools .nav-dd-menu{min-width:0;width:100%}}
+
+/* stats cards sit on a white card inside the dark hero: keep their text dark for contrast */
+.hero .st b{color:#10202F}
+.hero .st span{color:#51627A}
